@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "club.callshotgun/rides",
+  "title": "shotgun",
+  "description": "Live Uber, Lyft, and Waymo prices, ETAs, outlier hints, and SF corridor spreads via iPhone.",
+  "version": "1.2.1",
+  "websiteUrl": "https://callshotgun.club/agents",
+  "repository": {
+    "url": "https://github.com/gavinpola/shotgun-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://callshotgun.club/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://callshotgun.club/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://callshotgun.club/api/mcp"
+    }
+  ]
+}

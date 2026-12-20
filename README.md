@@ -43,7 +43,7 @@ No API key or OAuth login is required.
 ### Claude Code CLI
 
 ```bash
-claude mcp add shotgun --transport http https://callshotgun.club/api/mcp
+claude mcp add --transport http shotgun https://callshotgun.club/api/mcp
 ```
 
 ### Claude Desktop / Standard Streamable HTTP MCP

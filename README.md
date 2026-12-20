@@ -4,7 +4,7 @@ Live Uber, Lyft, and Waymo price comparison on iPhone (iOS 18+) for AI assistant
 
 - **MCP Endpoint:** `https://callshotgun.club/api/mcp`
 - **Server Card:** `https://callshotgun.club/.well-known/mcp/server-card.json`
-- **Official Registry ID:** `club.callshotgun/rides` (`v1.2.1`)
+- **Official Registry ID:** `club.callshotgun/rides` (`v1.2.2`)
 - **Agent Guide & Playground:** `https://callshotgun.club/agents`
 - **US App Store (Free, iOS 18+):** `https://apps.apple.com/us/app/id6846556377`
 
@@ -29,7 +29,7 @@ Cloud browsers hit Uber's `"Log in to see ride options"` wall and Waymo has no p
 }
 ```
 
-## Tools (`v1.2.1`)
+## Tools (`v1.2.2`)
 
 | Tool | Access | Summary |
 |---|---|---|

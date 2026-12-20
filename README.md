@@ -5,26 +5,46 @@
 [![MCP v1.2.2](https://img.shields.io/badge/MCP-v1.2.2-3D7BFF?style=flat)](https://callshotgun.club/agents)
 [![iOS 18+](https://img.shields.io/badge/iPhone-iOS%2018%2B%20Free-111116?style=flat)](https://apps.apple.com/us/app/id6846556377)
 
-Live Uber, Lyft, and Waymo price comparison on iPhone (iOS 18+) for AI assistants via Streamable HTTP MCP.
+Compare live **Uber, Lyft, and Waymo** ride prices all at once from Claude, ChatGPT, Cursor, Windsurf, Instinct, Muse, or any Streamable HTTP MCP client. No API key, no OAuth setup, no refresh tokens, and no cloud scraping.
 
-- **MCP Endpoint:** `https://callshotgun.club/api/mcp`
+- **Hosted Remote MCP Endpoint:** `https://callshotgun.club/api/mcp` (`Streamable HTTP`)
 - **Server Card:** `https://callshotgun.club/.well-known/mcp/server-card.json`
-- **Official Registry ID:** `club.callshotgun/rides` (`v1.2.2`)
-- **Live SF Ride Price Index:** [https://callshotgun.club/sf-ride-prices](https://callshotgun.club/sf-ride-prices) (JSON: `/api/sfindex`)
-- **Agent Guide & Playground:** [https://callshotgun.club/agents](https://callshotgun.club/agents)
+- **Official MCP Registry ID:** `club.callshotgun/rides` (`v1.2.2`)
+- **Live San Francisco Ride Price Index:** [https://callshotgun.club/sf-ride-prices](https://callshotgun.club/sf-ride-prices) (JSON: `/api/sfindex`)
+- **Interactive Agent Guide & Playground:** [https://callshotgun.club/agents](https://callshotgun.club/agents)
 - **US App Store (Free, iOS 18+):** [https://apps.apple.com/us/app/id6846556377](https://apps.apple.com/us/app/id6846556377)
 
-## Why shotgun Exists for AI Assistants
+## How shotgun Compares to Other Rideshare MCP Options
 
-Cloud browsers hit Uber's `"Log in to see ride options"` wall and Waymo has no public web quote API. **shotgun** bridges that gap cleanly without cloud scraping, third-party server geocoders, or ride-app passwords:
+Most rideshare MCP setups only cover one service, return generic estimates, or require API keys, Playwright browser scraping, or manually extracted private tokens. **shotgun** checks all three apps locally on the rider's iPhone in one hosted Streamable HTTP connector:
+
+| Option | Apps Covered | Pricing Source | Auth / Setup | Hosted Remote MCP |
+|---|---|---|---|---|
+| **shotgun (`club.callshotgun/rides`)** | **Uber + Lyft + Waymo** (+ manual Empower, Zoox, Robotaxi) | **Live personal signed-in prices** read locally on iPhone (~10s) | **Zero API keys, zero OAuth, zero tokens** (free iOS 18+ app + 1-time Shortcut) | **Yes** (`https://callshotgun.club/api/mcp`, `100/100` on mcptry) |
+| Official Uber Rides MCP (`mcp.uber.com`) | Uber only | 3P estimates (`get_estimates_between_two_locations`, developer preview) | Requires Uber Developer allowlisted `3p.rides.mcp` scope + OAuth | Yes |
+| Community Uber/Lyft comparison MCPs | Uber + Lyft (no Waymo) | Third-party pricing API | Requires bringing your own paid pricing API URL & key | Local stdio |
+| Lyft Playwright MCPs | Lyft only | Headless browser automation | Local Playwright setup; fragile against logins/CAPTCHAs | Local stdio |
+| Unofficial Waymo MCPs | Waymo only | Reverse-engineered private rider API | Requires manually extracting `WAYMO_REFRESH_TOKEN` | Local stdio |
+
+## Why shotgun Works Without Cloud Scraping
+
+Cloud browsers hit Uber's `"Log in to see ride options"` wall, Lyft has no public pricing API, and Waymo has no public web quote API. **shotgun** bridges that gap cleanly on-device:
 
 1. Call `start_live_ride_check(destination, pickup?, destination_lat?, destination_lng?, pickup_lat?, pickup_lng?, group_size?, ride_size?)` to create an ephemeral room link (`https://callshotgun.club/r/<CODE>`).
-2. The rider taps the link once on iPhone (`iOS 18+`). A one-time Apple Shortcut reads their own signed-in Uber, Lyft, and Waymo price screens locally on-device (~10 seconds).
+2. The rider taps the link once on iPhone (`iOS 18+`). A one-time Apple Shortcut opens their own signed-in Uber, Lyft, and Waymo apps and reads each price locally on-device (~10 seconds).
 3. Call `get_live_ride_quotes(room_code)` to read back cheapest-first live prices, best-effort ETAs, derived outlier/surge hints, comparison against the 7-day San Francisco median spread, field reliability metadata, and booking links (zero names, zero payment handles, never auto-books).
+
+Even before a rider taps on iPhone, agents can call `get_sf_ride_market_snapshot` for live rolling 7-day anonymized San Francisco city-wide (`k >= 20`) and 6-corridor (`k >= 5`) Uber, Lyft, and Waymo spreads.
 
 ## Quick Setup by Client
 
 No API key or OAuth login is required.
+
+### Claude Code CLI
+
+```bash
+claude mcp add shotgun --transport http https://callshotgun.club/api/mcp
+```
 
 ### Claude Desktop / Standard Streamable HTTP MCP
 

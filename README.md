@@ -2,13 +2,15 @@
 
 [![mcptry live status and score](https://mcptry.com/badge/club.callshotgun/rides.svg)](https://mcptry.com/servers/club.callshotgun/rides)
 [![Security Grade A](https://img.shields.io/badge/security-A-34D399?style=flat)](https://mcptry.com/servers/club.callshotgun/rides)
+[![Verified on Glama Grade A](https://img.shields.io/badge/Glama-Verified%20Grade%20A-34D399?style=flat)](https://glama.ai/mcp/connectors/club.callshotgun/rides)
 [![MCP v1.2.2](https://img.shields.io/badge/MCP-v1.2.2-3D7BFF?style=flat)](https://callshotgun.club/agents)
 [![iOS 18+](https://img.shields.io/badge/iPhone-iOS%2018%2B%20Free-111116?style=flat)](https://apps.apple.com/us/app/id6846556377)
 
 Compare live **Uber, Lyft, and Waymo** ride prices all at once from Claude, ChatGPT, Cursor, Windsurf, Instinct, Muse, or any Streamable HTTP MCP client. No API key, no OAuth setup, no refresh tokens, and no cloud scraping.
 
 - **Hosted Remote MCP Endpoint:** `https://callshotgun.club/api/mcp` (`Streamable HTTP`)
-- **Server Card:** `https://callshotgun.club/.well-known/mcp/server-card.json`
+- **Discovery Cards:** SEP-2127 `https://callshotgun.club/.well-known/mcp.json` (`/api/mcp/server-card`) & SEP-1649 `https://callshotgun.club/.well-known/mcp/server-card.json`
+- **Verified Directory Listings:** [Glama Connectors (Grade A, 100% Healthy)](https://glama.ai/mcp/connectors/club.callshotgun/rides) · [mcptry (100/100, Security A)](https://mcptry.com/servers/club.callshotgun/rides)
 - **Official MCP Registry ID:** `club.callshotgun/rides` (`v1.2.2`)
 - **Live San Francisco Ride Price Index:** [https://callshotgun.club/sf-ride-prices](https://callshotgun.club/sf-ride-prices) (JSON: `/api/sfindex`)
 - **Interactive Agent Guide & Playground:** [https://callshotgun.club/agents](https://callshotgun.club/agents)
@@ -65,6 +67,19 @@ claude mcp add --transport http shotgun https://callshotgun.club/api/mcp
 {
   "mcpServers": {
     "shotgun": {
+      "url": "https://callshotgun.club/api/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "shotgun": {
+      "type": "http",
       "url": "https://callshotgun.club/api/mcp"
     }
   }

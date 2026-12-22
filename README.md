@@ -1,11 +1,10 @@
 # shotgun MCP Server (`club.callshotgun/rides`)
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gavinpola-shotgun-mcp-b089b69d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gavinpola-shotgun-mcp-b089b69d)
-
 
 [![mcptry live status and score](https://mcptry.com/badge/club.callshotgun/rides.svg)](https://mcptry.com/servers/club.callshotgun/rides)
 [![Security Grade A](https://img.shields.io/badge/security-A-34D399?style=flat)](https://mcptry.com/servers/club.callshotgun/rides)
 [![Verified on Glama Grade A](https://img.shields.io/badge/Glama-Verified%20Grade%20A-34D399?style=flat)](https://glama.ai/mcp/connectors/club.callshotgun/rides)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/gavinpola/shotgun-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gavinpola-shotgun-mcp-b089b69d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gavinpola-shotgun-mcp-b089b69d)
 [![MCP v1.2.2](https://img.shields.io/badge/MCP-v1.2.2-3D7BFF?style=flat)](https://callshotgun.club/agents)
 [![iOS 18+](https://img.shields.io/badge/iPhone-iOS%2018%2B%20Free-111116?style=flat)](https://apps.apple.com/us/app/id6846556377)
 
@@ -13,7 +12,7 @@ Compare live **Uber, Lyft, and Waymo** ride prices all at once from Claude, Chat
 
 - **Hosted Remote MCP Endpoint:** `https://callshotgun.club/api/mcp` (`Streamable HTTP`)
 - **Discovery Cards:** SEP-2127 `https://callshotgun.club/.well-known/mcp.json` (`/api/mcp/server-card`) & SEP-1649 `https://callshotgun.club/.well-known/mcp/server-card.json`
-- **Verified Directory Listings:** [Glama Connectors (Grade A, 100% Healthy)](https://glama.ai/mcp/connectors/club.callshotgun/rides) · [mcptry (100/100, Security A)](https://mcptry.com/servers/club.callshotgun/rides) · [mcpservers.org](https://mcpservers.org/servers/gavinpola/shotgun-mcp)
+- **Verified Directory Listings:** [Glama Connectors (Grade A, 100% Healthy)](https://glama.ai/mcp/connectors/club.callshotgun/rides) · [mcptry (100/100, Security A)](https://mcptry.com/servers/club.callshotgun/rides) · [mcpservers.org](https://mcpservers.org/servers/gavinpola/shotgun-mcp) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-gavinpola-shotgun-mcp-b089b69d)
 - **Official MCP Registry ID:** `club.callshotgun/rides` (`v1.2.2`)
 - **Live San Francisco Ride Price Index:** [https://callshotgun.club/sf-ride-prices](https://callshotgun.club/sf-ride-prices) (JSON: `/api/sfindex`)
 - **Interactive Agent Guide & Playground:** [https://callshotgun.club/agents](https://callshotgun.club/agents)

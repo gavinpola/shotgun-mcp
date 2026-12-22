@@ -1,4 +1,6 @@
 # shotgun MCP Server (`club.callshotgun/rides`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gavinpola-shotgun-mcp-b089b69d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gavinpola-shotgun-mcp-b089b69d)
+
 
 [![mcptry live status and score](https://mcptry.com/badge/club.callshotgun/rides.svg)](https://mcptry.com/servers/club.callshotgun/rides)
 [![Security Grade A](https://img.shields.io/badge/security-A-34D399?style=flat)](https://mcptry.com/servers/club.callshotgun/rides)
